@@ -1,2 +1,3 @@
 "Hello Git"ÿ
 "This is my second line."ÿ
+"New feature: Git branching!"ÿ
