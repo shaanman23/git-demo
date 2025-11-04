@@ -1,1 +1,2 @@
 "Hello Git"ÿ
+"This is my second line."ÿ
